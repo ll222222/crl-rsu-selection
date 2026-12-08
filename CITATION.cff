@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data or analysis programs, cite this release and record the Git commit."
+type: dataset
+title: "RSU Selection for CRL Dissemination: Simulation Data and Analysis"
+version: 1.0.0
+date-released: 2026-12-08
+authors:
+  - family-names: "Lei"
+    given-names: "Liangjian"
+    affiliation: "Nanchang Hangkong University"
+repository-code: "https://github.com/ll222222/crl-rsu-selection"
+url: "https://github.com/ll222222/crl-rsu-selection"
+keywords:
+  - certificate revocation list
+  - roadside unit selection
+  - vehicular networks
+  - simulation
+  - LuST
+abstract: >-
+  Data and analysis for comparing RSU entry-point selection in a single CRL
+  release, including payload, activation-budget, hop-limit, and traffic-density
+  experiments. Original-language contributor name: 雷良健; affiliation: 南昌航空大学.
