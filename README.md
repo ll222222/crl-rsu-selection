@@ -1,3 +1,5 @@
+> **Download and extract first:** The complete 569-file dataset and analysis tree is distributed in [crl-rsu-selection_v1.0.0.zip](crl-rsu-selection_v1.0.0.zip). Extract it into an empty directory and run the commands below from that extracted directory. The archive includes SHA256SUMS for 568 files. Archive SHA-256: `502371e782ef570f80728dc5ddc033695a72c9b9f912f1d6b5c65acbb7b939d0`.
+
 # RSU Selection for CRL Dissemination
 
 Simulation data, analysis programs, and recovered simulation materials for:
